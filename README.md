@@ -1,1 +1,1 @@
-# SANDRA
+Official website project for Sandra P. A clean, modern, and user-friendly website designed to share information and connect with visitors.
